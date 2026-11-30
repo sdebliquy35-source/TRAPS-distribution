@@ -209,14 +209,22 @@
     },
     "wifi": {
       "latest": {
-        "build": 6,
-        "version": "1.5",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-6/TRAPS-Wifi-1.5.apk",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-6",
-        "sha256": "2d109b63f886cb89ddf6b7fef545b116046b7dd9fd29bb161f11b45db4c16845",
-        "bytes": 376332
+        "build": 7,
+        "version": "1.6",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-7/TRAPS-Wifi-1.6.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-7",
+        "sha256": "eaf42ff4858df12726462e7a80026acb37d6b4729f5713ceee8ee446128fb0d7",
+        "bytes": 451491
       },
       "releases": [
+        {
+          "build": 7,
+          "version": "1.6",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-7/TRAPS-Wifi-1.6.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-7",
+          "sha256": "eaf42ff4858df12726462e7a80026acb37d6b4729f5713ceee8ee446128fb0d7",
+          "bytes": 451491
+        },
         {
           "build": 6,
           "version": "1.5",
