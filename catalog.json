@@ -3,14 +3,22 @@
   "applications": {
     "traps": {
       "latest": {
-        "build": 129,
-        "version": "2.0.0-129",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-129/TRAPS_2.0_APK129.apk",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-129",
-        "sha256": "c04706b3d8a56845a3d27e5572a08e1b6d30a6488a2e7eeffebef77d6a318df5",
-        "bytes": 2973190
+        "build": 144,
+        "version": "2.0.0-144",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-144/TRAPS_2.0_APK144.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-144",
+        "sha256": "199442468b457734a34cf85a80d839449cfe71147287ec841217bd01fde6e121",
+        "bytes": 2997766
       },
       "releases": [
+        {
+          "build": 144,
+          "version": "2.0.0-144",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-144/TRAPS_2.0_APK144.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-144",
+          "sha256": "199442468b457734a34cf85a80d839449cfe71147287ec841217bd01fde6e121",
+          "bytes": 2997766
+        },
         {
           "build": 129,
           "version": "2.0.0-129",
@@ -81,14 +89,6 @@
           "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-117/TRAPS_2.0_APK117.apk",
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-117",
           "sha256": "074bfe77a71d942f0d186efb686e6acb31bceea1411efbfa4b602bb308f57b25",
-          "bytes": 2841748
-        },
-        {
-          "build": 116,
-          "version": "2.0.0-116",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-116/TRAPS_2.0_APK116.apk",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-116",
-          "sha256": "5fc06d38bd9795c9daa8e89af65456161812757530e58b682b989b1c5185475c",
           "bytes": 2841748
         }
       ]
