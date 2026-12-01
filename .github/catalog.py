@@ -35,6 +35,9 @@ for r in releases:
     if app=='jugement' and 'installerProtocol' in value:
         if type(value['installerProtocol'])is not int or value['installerProtocol']!=1 or not re.fullmatch('[a-f0-9]{64}',value.get('licenseSha256','')):raise ValueError('Protocole ou licence de mise à jour invalide')
         entry.update(installerProtocol=1,licenseSha256=value['licenseSha256'])
+    if 'browserInstallerProtocol' in value:
+        if app!='jugement' or not name.endswith('.zip') or type(value['browserInstallerProtocol'])is not int or value['browserInstallerProtocol']!=1 or not re.fullmatch('[a-f0-9]{64}',value.get('licenseSha256','')):raise ValueError('Protocole navigateur ou licence invalide')
+        entry.update(browserInstallerProtocol=1,licenseSha256=value['licenseSha256'])
     apps[app].append(entry)
 # Publish a catalogue with ten entries first, before removing any superseded downloads.
 catalog={'schema':1,'applications':{}}
