@@ -23,7 +23,9 @@ for r in releases:
     value=json.loads(request('/releases/assets/'+str(metadata['id']),accept='application/octet-stream'))
     app=value.get('app');build=value.get('build');name=value.get('file','');sha=value.get('sha256','')
     if app not in apps or type(build)is not int or build<=0 or not re.fullmatch('[a-f0-9]{64}',sha):raise ValueError('Métadonnées de version invalides')
-    if not re.fullmatch(r'[A-Za-z0-9_.-]+\.(apk|exe)',name):raise ValueError('Nom de téléchargement invalide')
+    allowed = r'[A-Za-z0-9_.-]+\.(exe|zip)' if app=='jugement' else r'[A-Za-z0-9_.-]+\.apk'
+    if not re.fullmatch(allowed,name):raise ValueError('Nom de téléchargement invalide')
+    if name.endswith('.zip') and 'installerProtocol' in value:raise ValueError('Un ZIP exige une installation manuelle')
     asset=next(a for a in r['assets'] if a['name']==name)
     digest=asset.get('digest')
     if digest and digest!='sha256:'+sha:raise ValueError('Empreinte différente du fichier GitHub')
