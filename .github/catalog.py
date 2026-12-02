@@ -1,7 +1,8 @@
 """Release metadata only. No private repository, user data or application source is read."""
-import json,os,re,urllib.request,base64,hashlib
+import json,os,re,urllib.request,urllib.error,urllib.parse,base64,hashlib
+from pathlib import Path
 REPO=os.environ['GITHUB_REPOSITORY'];API='https://api.github.com/repos/'+REPO
-HEADERS={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'TRAPS-distribution'}
+HEADERS={'Cache-Control':'no-cache','Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'TRAPS-distribution'}
 def request(path,method='GET',data=None,accept=None):
     h=dict(HEADERS)
     if accept:h['Accept']=accept
@@ -10,11 +11,50 @@ def request(path,method='GET',data=None,accept=None):
         raw=r.read()
         if r.status==204:return None
         return raw if accept=='application/octet-stream' else json.loads(raw)
+# Read the current catalogue from the branch, not from the triggering tag.
+current=request('/contents/catalog.json')
+current_bytes=base64.b64decode(current['content'])
+current_catalog=json.loads(current_bytes)
 releases=[];page=1
 while True:
     batch=request('/releases?per_page=100&page='+str(page));releases+=batch
     if len(batch)<100:break
     page+=1
+# A release can be public by tag before it appears in the list endpoint.
+# Confirm the current catalogue and triggering release directly, so a delayed
+# list response cannot silently replace a new release with an older one.
+by_tag={r['tag_name']:r for r in releases}
+required=set()
+for app,value in current_catalog.get('applications',{}).items():
+    if app not in ('traps','jugement','wifi'):continue
+    for entry in [value.get('latest'),*value.get('releases',[])]:
+        if isinstance(entry,dict) and type(entry.get('build')) is int and entry['build']>0:
+            required.add(app+'-'+str(entry['build']))
+event_path=os.environ.get('GITHUB_EVENT_PATH')
+if event_path:
+    event=json.loads(Path(event_path).read_text(encoding='utf-8'))
+    triggering=event.get('release') or {}
+    tag=triggering.get('tag_name','')
+    if re.fullmatch(r'(traps|jugement|wifi)-[1-9][0-9]*',tag):
+        required.add(tag)
+try:
+    latest=request('/releases/latest')
+except urllib.error.HTTPError as error:
+    if error.code!=404:raise
+else:
+    by_tag[latest['tag_name']]=latest
+    required.add(latest['tag_name'])
+for tag in sorted(required):
+    try:
+        release=request('/releases/tags/'+urllib.parse.quote(tag,safe=''))
+    except urllib.error.HTTPError as error:
+        if error.code!=404:raise
+        # A confirmed deletion is different from absence in a delayed list.
+        by_tag.pop(tag,None)
+    else:
+        if release.get('tag_name')!=tag:raise ValueError('Réponse de version inattendue')
+        by_tag[tag]=release
+releases=list(by_tag.values())
 apps={'traps':[],'jugement':[],'wifi':[]};known=[]
 for r in releases:
     if r.get('draft') or r.get('prerelease'):continue
@@ -47,7 +87,7 @@ for app,items in apps.items():
     if len({x['build'] for x in items})!=len(items):raise ValueError('Versions dupliquées')
     old+=items[10:];kept=[{k:v for k,v in x.items() if k!='_release'} for x in items[:10]]
     catalog['applications'][app]={'latest':kept[0] if kept else None,'releases':kept}
-content=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode();current=request('/contents/catalog.json')
+content=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()
 if base64.b64decode(current['content'])!=content:
     request('/contents/catalog.json','PUT',dict(message='Actualise les versions publiées',sha=current['sha'],content=base64.b64encode(content).decode()))
 for item in old:request('/releases/'+str(item['_release']),'DELETE')
