@@ -2,6 +2,9 @@ name: Catalogue et dix dernières versions
 on:
   release:
     types: [published, edited, deleted]
+  push:
+    branches: [main]
+    paths: ['.github/catalog.py', '.github/workflows/catalog.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 .github/catalog.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
