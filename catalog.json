@@ -95,16 +95,26 @@
     },
     "jugement": {
       "latest": {
-        "build": 124,
-        "version": "0.124",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-124/Jugement_TRAPS_0.124_Windows_x64.zip",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-124",
-        "sha256": "5a40ca59f093da82d89d79670a32d3a9411a81cf232c55bd91a983ec82dcf01b",
-        "bytes": 42115952,
+        "build": 125,
+        "version": "0.125",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-125/Jugement_TRAPS_0.125_Windows_x64.zip",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-125",
+        "sha256": "65cdf3fb37a78d7cf121db1a43c31d064d05f4fedef00be0ddfede0036d7428f",
+        "bytes": 42302522,
         "browserInstallerProtocol": 1,
         "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
       },
       "releases": [
+        {
+          "build": 125,
+          "version": "0.125",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-125/Jugement_TRAPS_0.125_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-125",
+          "sha256": "65cdf3fb37a78d7cf121db1a43c31d064d05f4fedef00be0ddfede0036d7428f",
+          "bytes": 42302522,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
         {
           "build": 124,
           "version": "0.124",
@@ -188,16 +198,6 @@
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-99",
           "sha256": "af9d3e8955840437a6026ee48a5daa755505759dc8b7ee150bd1c4123ba5fa8d",
           "bytes": 133808716,
-          "installerProtocol": 1,
-          "licenseSha256": "2e73860416a50908878eeff679b9a31b5e068f20642038454e553c562840f1ce"
-        },
-        {
-          "build": 98,
-          "version": "0.98",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-98/Jugement_TRAPS_0.98_Windows_x64.exe",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-98",
-          "sha256": "d39f7b123357ebf592fa870ff2189804df7e4328c29f84fa269429cf80ead5fa",
-          "bytes": 133815572,
           "installerProtocol": 1,
           "licenseSha256": "2e73860416a50908878eeff679b9a31b5e068f20642038454e553c562840f1ce"
         }
