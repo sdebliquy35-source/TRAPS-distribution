@@ -88,6 +88,29 @@ for r in releases:
     if 'browserInstallerProtocol' in value:
         if app!='jugement' or not name.endswith('.zip') or type(value['browserInstallerProtocol'])is not int or value['browserInstallerProtocol']!=1 or not re.fullmatch('[a-f0-9]{64}',value.get('licenseSha256','')):raise ValueError('Protocole navigateur ou licence invalide')
         entry.update(browserInstallerProtocol=1,licenseSha256=value['licenseSha256'])
+    if 'browserPatchProtocol' in value:
+        if type(value['browserPatchProtocol'])is not int or value['browserPatchProtocol']!=1 or entry.get('browserInstallerProtocol')!=1:raise ValueError('Protocole de correctif invalide')
+        patches=value.get('patches')
+        if not isinstance(patches,list) or not 1<=len(patches)<=16:raise ValueError('Correctifs invalides')
+        selected=[];identities=set()
+        for patch in patches:
+            if not isinstance(patch,dict) or patch.get('role')not in ('server','ja') or type(patch.get('baseBuild'))is not int or not 0<patch['baseBuild']<build:raise ValueError('Base de correctif invalide')
+            if not isinstance(patch.get('baseVersion'),str) or not 0<len(patch['baseVersion'])<=60:raise ValueError('Version de base invalide')
+            for key in ('sha256','baseManifestSha256','targetManifestSha256'):
+                if not isinstance(patch.get(key),str) or not re.fullmatch('[a-f0-9]{64}',patch[key]):raise ValueError('Empreinte de correctif invalide')
+            filename=patch.get('file','')
+            if not re.fullmatch(r'[A-Za-z0-9_.-]+\.zip',filename) or filename==name:raise ValueError('Fichier de correctif invalide')
+            files=[a for a in r['assets']if a['name']==filename]
+            if len(files)!=1:raise ValueError('Asset de correctif absent ou dupliqué')
+            item=files[0]
+            if item.get('digest')and item['digest']!='sha256:'+patch['sha256']:raise ValueError('Correctif GitHub différent')
+            if type(patch.get('bytes'))is not int or not 0<patch['bytes']<=512*1024*1024 or item['size']!=patch['bytes']:raise ValueError('Taille de correctif différente')
+            identity=(patch['role'],patch['baseBuild'],patch['baseManifestSha256'])
+            if identity in identities:raise ValueError('Correctif dupliqué')
+            identities.add(identity)
+            selected.append(dict({k:patch[k]for k in ('role','baseBuild','baseVersion','baseManifestSha256','targetManifestSha256','sha256','bytes')},url=item['browser_download_url']))
+        entry.update(browserPatchProtocol=1,patches=selected)
+    elif 'patches'in value:raise ValueError('Protocole de correctif absent')
     apps[app].append(entry)
 # Publish a catalogue with ten entries first, before removing any superseded downloads.
 catalog={'schema':1,'applications':{}}
