@@ -15,6 +15,13 @@ def request(path,method='GET',data=None,accept=None):
 current=request('/contents/catalog.json')
 current_bytes=base64.b64decode(current['content'])
 current_catalog=json.loads(current_bytes)
+try:
+    current_v2=request('/contents/catalog-v2.json')
+except urllib.error.HTTPError as error:
+    if error.code!=404:raise
+    current_v2=None
+current_catalogs=[current_catalog]
+if current_v2:current_catalogs.append(json.loads(base64.b64decode(current_v2['content'])))
 releases=[];page=1
 while True:
     batch=request('/releases?per_page=100&page='+str(page));releases+=batch
@@ -25,11 +32,14 @@ while True:
 # list response cannot silently replace a new release with an older one.
 by_tag={r['tag_name']:r for r in releases}
 required=set()
-for app,value in current_catalog.get('applications',{}).items():
-    if app not in ('traps','jugement','wifi'):continue
-    for entry in [value.get('latest'),*value.get('releases',[])]:
-        if isinstance(entry,dict) and type(entry.get('build')) is int and entry['build']>0:
-            required.add(app+'-'+str(entry['build']))
+for previous in current_catalogs:
+    for app,value in previous.get('applications',{}).items():
+        if app not in ('traps','jugement','wifi'):continue
+        for entry in [value.get('latest'),*value.get('releases',[])]:
+            if isinstance(entry,dict) and type(entry.get('build')) is int and entry['build']>0:
+                required.add(app+'-'+str(entry['build']))
+# Keep the repair entry reachable for clients whose old updater cannot repair itself.
+required.add('jugement-128')
 event_path=os.environ.get('GITHUB_EVENT_PATH')
 if event_path:
     event=json.loads(Path(event_path).read_text(encoding='utf-8'))
@@ -87,8 +97,28 @@ for app,items in apps.items():
     if len({x['build'] for x in items})!=len(items):raise ValueError('Versions dupliquées')
     old+=items[10:];kept=[{k:v for k,v in x.items() if k!='_release'} for x in items[:10]]
     catalog['applications'][app]={'latest':kept[0] if kept else None,'releases':kept}
-content=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()
-if base64.b64decode(current['content'])!=content:
-    request('/contents/catalog.json','PUT',dict(message='Actualise les versions publiées',sha=current['sha'],content=base64.b64encode(content).decode()))
-for item in old:request('/releases/'+str(item['_release']),'DELETE')
-print('Catalogue publié ; dix versions maximum conservées par application.')
+def publish_catalog(path,value,previous,message):
+    content=(json.dumps(value,ensure_ascii=False,indent=2)+'\n').encode()
+    if previous and base64.b64decode(previous['content'])==content:return
+    body=dict(message=message,content=base64.b64encode(content).decode())
+    if previous:body['sha']=previous['sha']
+    request('/contents/'+path,'PUT',body)
+# Corrected clients read this channel. Protocol1 continues to mean the same
+# verified package transaction; no race protocol or outgoing transmission changes.
+publish_catalog('catalog-v2.json',catalog,current_v2,'Actualise les versions pour les assistants corriges')
+legacy=json.loads(json.dumps(catalog))
+repair=[{k:v for k,v in x.items() if k!='_release'} for x in apps['jugement'] if x['build']<=128][:10]
+for entry in repair:
+    entry.pop('browserInstallerProtocol',None)
+    entry.pop('installerProtocol',None)
+    entry.pop('browserPatchProtocol',None)
+    entry.pop('patches',None)
+    # Old clients cannot display new remote guidance. Their existing manual
+    # link opens the release instructions before the operator downloads its ZIP.
+    if entry['build']==128:entry['url']=entry['page']
+legacy['applications']['jugement']={'latest':repair[0] if repair else None,'releases':repair}
+publish_catalog('catalog.json',legacy,current,'Oriente les anciens assistants vers la migration guidee')
+# Keep ten catalogue entries without deleting existing public installers.
+# In particular, publishing the repair must not remove the last legacy EXE
+# or another download that an operator may still need for recovery.
+print('Catalogues publies : migration manuelle des anciens assistants, mises a jour automatiques des clients corriges ; dix entrees par application, anciens telechargements conserves.')
