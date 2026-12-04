@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "applications": {
+    "traps": {
+      "latest": {
+        "build": 152,
+        "version": "2.0.0-152",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-152/TRAPS_2.0_APK152.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-152",
+        "sha256": "d43b14bcb62199802da2b4f353ef977746ec731d595d2cc0ceef0afd4c9a2239",
+        "bytes": 3014150
+      },
+      "releases": [
+        {
+          "build": 152,
+          "version": "2.0.0-152",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-152/TRAPS_2.0_APK152.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-152",
+          "sha256": "d43b14bcb62199802da2b4f353ef977746ec731d595d2cc0ceef0afd4c9a2239",
+          "bytes": 3014150
+        },
+        {
+          "build": 146,
+          "version": "2.0.0-146",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-146/TRAPS_2.0_APK146.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-146",
+          "sha256": "257758789d33ba63282d6f3dd921b41bd75d38a9348d65f80087535d5796acdb",
+          "bytes": 3005958
+        },
+        {
+          "build": 144,
+          "version": "2.0.0-144",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-144/TRAPS_2.0_APK144.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-144",
+          "sha256": "199442468b457734a34cf85a80d839449cfe71147287ec841217bd01fde6e121",
+          "bytes": 2997766
+        },
+        {
+          "build": 129,
+          "version": "2.0.0-129",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-129/TRAPS_2.0_APK129.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-129",
+          "sha256": "c04706b3d8a56845a3d27e5572a08e1b6d30a6488a2e7eeffebef77d6a318df5",
+          "bytes": 2973190
+        },
+        {
+          "build": 128,
+          "version": "2.0.0-128",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-128/TRAPS_2.0_APK128.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-128",
+          "sha256": "bed311acd8efaef0a72813840c7cb4bb9acaea302c66219ec239b83b564bdfa8",
+          "bytes": 2973190
+        },
+        {
+          "build": 127,
+          "version": "2.0.0-127",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-127/TRAPS_2.0_APK127.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-127",
+          "sha256": "2bec7933a85e98857ba12eecb9afb22b59e2903a3d5b63b0b85a6c60b3266ad1",
+          "bytes": 2973190
+        },
+        {
+          "build": 126,
+          "version": "2.0.0-126",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-126/TRAPS_2.0_APK126.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-126",
+          "sha256": "c5a9f5f4a57e59dd9938b8c8191f86072b5136581cf6eb907aac36d9d90bf61c",
+          "bytes": 2973190
+        },
+        {
+          "build": 122,
+          "version": "2.0.0-122",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-122/TRAPS_2.0_APK122.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-122",
+          "sha256": "9a56fd1787c001acb28b0d905c31ff6c36b644bf5630e9b521c3311e9e6d5885",
+          "bytes": 2969094
+        },
+        {
+          "build": 120,
+          "version": "2.0.0-120",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-120/TRAPS_2.0_APK120.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-120",
+          "sha256": "a5ea98ac89c7abb4ea94113e1488686fedc5b6b47e1c7dd35c7fbadbdbeabed5",
+          "bytes": 2845844
+        },
+        {
+          "build": 119,
+          "version": "2.0.0-119",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-119/TRAPS_2.0_APK119.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-119",
+          "sha256": "c55472fa30e103d586644b39f5724102a3a209e146372d90ee78a4bda687f6d4",
+          "bytes": 2841748
+        }
+      ]
+    },
+    "jugement": {
+      "latest": {
+        "build": 127,
+        "version": "0.127",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-127/Jugement_TRAPS_0.127_Windows_x64.zip",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-127",
+        "sha256": "c30cb8d3977f0e5033eeeeaac639bcd2f7cc5ce6abbd0952a6d33d0df092bcf2",
+        "bytes": 42329079,
+        "browserInstallerProtocol": 1,
+        "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+      },
+      "releases": [
+        {
+          "build": 127,
+          "version": "0.127",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-127/Jugement_TRAPS_0.127_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-127",
+          "sha256": "c30cb8d3977f0e5033eeeeaac639bcd2f7cc5ce6abbd0952a6d33d0df092bcf2",
+          "bytes": 42329079,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 126,
+          "version": "0.126",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-126/Jugement_TRAPS_0.126_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-126",
+          "sha256": "62c81c797fec0306e827a775e3fd26139a9b5a3e8c38668fbe29d5bb94e6fc7b",
+          "bytes": 42303155,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 125,
+          "version": "0.125",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-125/Jugement_TRAPS_0.125_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-125",
+          "sha256": "65cdf3fb37a78d7cf121db1a43c31d064d05f4fedef00be0ddfede0036d7428f",
+          "bytes": 42302522,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 124,
+          "version": "0.124",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-124/Jugement_TRAPS_0.124_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-124",
+          "sha256": "5a40ca59f093da82d89d79670a32d3a9411a81cf232c55bd91a983ec82dcf01b",
+          "bytes": 42115952,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 122,
+          "version": "0.122",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-122/Jugement_TRAPS_0.122_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-122",
+          "sha256": "93a1d4ab925ee8a7d83e6bced7d08862bca346575bbea52d667cd7b04d8d7ac8",
+          "bytes": 42091737,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 121,
+          "version": "0.121",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-121/Jugement_TRAPS_0.121_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-121",
+          "sha256": "39d0a233fe3e4cdbcbb7eb37636f11386794fd6667351452ce52657164490023",
+          "bytes": 42064383,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 120,
+          "version": "0.120",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-120/Jugement_TRAPS_0.120_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-120",
+          "sha256": "46c6c8a3c32779c49fd84f26afbbb1560069923d9d48fea0c56e4e1119521690",
+          "bytes": 42041988,
+          "browserInstallerProtocol": 1,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
+        {
+          "build": 119,
+          "version": "0.119",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-119/Jugement_TRAPS_0.119_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-119",
+          "sha256": "0e396775e76994cece4c53670ec036822f36da587473e935f9d7dd8d67bcd401",
+          "bytes": 42021867
+        },
+        {
+          "build": 118,
+          "version": "0.118",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-118/Jugement_TRAPS_0.118_Windows_x64.zip",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-118",
+          "sha256": "37b8e388686d846ad20e7e7ec9abb1e11ce065c42a7517f298cc8014af100a9e",
+          "bytes": 42021744
+        },
+        {
+          "build": 108,
+          "version": "0.108",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-108/Jugement_TRAPS_0.108_Windows_x64.exe",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-108",
+          "sha256": "34a5fdac736266e242c0f37e3ec8a5a308d8c4ff0b10407ac63f7535ca1d2990",
+          "bytes": 133849114,
+          "installerProtocol": 1,
+          "licenseSha256": "2e73860416a50908878eeff679b9a31b5e068f20642038454e553c562840f1ce"
+        }
+      ]
+    },
+    "wifi": {
+      "latest": {
+        "build": 7,
+        "version": "1.6",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-7/TRAPS-Wifi-1.6.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-7",
+        "sha256": "eaf42ff4858df12726462e7a80026acb37d6b4729f5713ceee8ee446128fb0d7",
+        "bytes": 451491
+      },
+      "releases": [
+        {
+          "build": 7,
+          "version": "1.6",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-7/TRAPS-Wifi-1.6.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-7",
+          "sha256": "eaf42ff4858df12726462e7a80026acb37d6b4729f5713ceee8ee446128fb0d7",
+          "bytes": 451491
+        },
+        {
+          "build": 6,
+          "version": "1.5",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/wifi-6/TRAPS-Wifi-1.5.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/wifi-6",
+          "sha256": "2d109b63f886cb89ddf6b7fef545b116046b7dd9fd29bb161f11b45db4c16845",
+          "bytes": 376332
+        }
+      ]
+    }
+  }
+}
