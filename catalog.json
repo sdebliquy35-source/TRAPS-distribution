@@ -95,15 +95,24 @@
     },
     "jugement": {
       "latest": {
-        "build": 128,
-        "version": "0.128",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-128",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-128",
-        "sha256": "57af900881d1b6cf5258d1d57ad231a04f058b7625d910e46861047fbbb5686c",
-        "bytes": 42333080,
+        "build": 129,
+        "version": "0.129",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-129",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-129",
+        "sha256": "cb4b5afc5dfb8bd13d9cfa367bfd29c3a958a374b21a7ad17b6c48da670aa836",
+        "bytes": 42338900,
         "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
       },
       "releases": [
+        {
+          "build": 129,
+          "version": "0.129",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-129",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-129",
+          "sha256": "cb4b5afc5dfb8bd13d9cfa367bfd29c3a958a374b21a7ad17b6c48da670aa836",
+          "bytes": 42338900,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
         {
           "build": 128,
           "version": "0.128",
@@ -183,14 +192,6 @@
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-119",
           "sha256": "0e396775e76994cece4c53670ec036822f36da587473e935f9d7dd8d67bcd401",
           "bytes": 42021867
-        },
-        {
-          "build": 118,
-          "version": "0.118",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-118/Jugement_TRAPS_0.118_Windows_x64.zip",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-118",
-          "sha256": "37b8e388686d846ad20e7e7ec9abb1e11ce065c42a7517f298cc8014af100a9e",
-          "bytes": 42021744
         }
       ]
     },
