@@ -3,14 +3,22 @@
   "applications": {
     "traps": {
       "latest": {
-        "build": 152,
-        "version": "2.0.0-152",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-152/TRAPS_2.0_APK152.apk",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-152",
-        "sha256": "d43b14bcb62199802da2b4f353ef977746ec731d595d2cc0ceef0afd4c9a2239",
-        "bytes": 3014150
+        "build": 153,
+        "version": "2.0.0-153",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-153/TRAPS_2.0_APK153.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-153",
+        "sha256": "205e74ab6b268643e01f54b2b5f171838e60c2f86cc735c559243068e9fb167f",
+        "bytes": 3018246
       },
       "releases": [
+        {
+          "build": 153,
+          "version": "2.0.0-153",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-153/TRAPS_2.0_APK153.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-153",
+          "sha256": "205e74ab6b268643e01f54b2b5f171838e60c2f86cc735c559243068e9fb167f",
+          "bytes": 3018246
+        },
         {
           "build": 152,
           "version": "2.0.0-152",
@@ -82,14 +90,6 @@
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-120",
           "sha256": "a5ea98ac89c7abb4ea94113e1488686fedc5b6b47e1c7dd35c7fbadbdbeabed5",
           "bytes": 2845844
-        },
-        {
-          "build": 119,
-          "version": "2.0.0-119",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-119/TRAPS_2.0_APK119.apk",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-119",
-          "sha256": "c55472fa30e103d586644b39f5724102a3a209e146372d90ee78a4bda687f6d4",
-          "bytes": 2841748
         }
       ]
     },
