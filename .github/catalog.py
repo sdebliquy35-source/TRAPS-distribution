@@ -130,7 +130,7 @@ def publish_catalog(path,value,previous,message):
 # verified package transaction; no race protocol or outgoing transmission changes.
 publish_catalog('catalog-v2.json',catalog,current_v2,'Actualise les versions pour les assistants corriges')
 legacy=json.loads(json.dumps(catalog))
-repair=[{k:v for k,v in x.items() if k!='_release'} for x in apps['jugement'] if x['build']<=128][:10]
+repair=[{k:v for k,v in x.items() if k!='_release'} for x in apps['jugement']][:10]
 for entry in repair:
     entry.pop('browserInstallerProtocol',None)
     entry.pop('installerProtocol',None)
@@ -138,7 +138,7 @@ for entry in repair:
     entry.pop('patches',None)
     # Old clients cannot display new remote guidance. Their existing manual
     # link opens the release instructions before the operator downloads its ZIP.
-    if entry['build']==128:entry['url']=entry['page']
+    if entry['build']>=128:entry['url']=entry['page']
 legacy['applications']['jugement']={'latest':repair[0] if repair else None,'releases':repair}
 publish_catalog('catalog.json',legacy,current,'Oriente les anciens assistants vers la migration guidee')
 # Keep ten catalogue entries without deleting existing public installers.
