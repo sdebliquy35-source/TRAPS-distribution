@@ -95,15 +95,24 @@
     },
     "jugement": {
       "latest": {
-        "build": 134,
-        "version": "0.134",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-134",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-134",
-        "sha256": "2ec23edf02462adec5d62840ba93379ed9742245e31a9765afe7091e77c11e6f",
-        "bytes": 42398749,
+        "build": 135,
+        "version": "0.135",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-135",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-135",
+        "sha256": "0a62ee2e089ab1c9d7263c4da47fac35439f0ef9e7aa220c8756a43c313d230f",
+        "bytes": 42429172,
         "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
       },
       "releases": [
+        {
+          "build": 135,
+          "version": "0.135",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-135",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-135",
+          "sha256": "0a62ee2e089ab1c9d7263c4da47fac35439f0ef9e7aa220c8756a43c313d230f",
+          "bytes": 42429172,
+          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
+        },
         {
           "build": 134,
           "version": "0.134",
@@ -183,15 +192,6 @@
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-122",
           "sha256": "93a1d4ab925ee8a7d83e6bced7d08862bca346575bbea52d667cd7b04d8d7ac8",
           "bytes": 42091737,
-          "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
-        },
-        {
-          "build": 121,
-          "version": "0.121",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/jugement-121/Jugement_TRAPS_0.121_Windows_x64.zip",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-121",
-          "sha256": "39d0a233fe3e4cdbcbb7eb37636f11386794fd6667351452ce52657164490023",
-          "bytes": 42064383,
           "licenseSha256": "e993f9bd8a16030c4b69a88c5546d506de801aa7d167bd6d7eaf51fbfe899f1c"
         }
       ]
