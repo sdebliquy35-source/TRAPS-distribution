@@ -1,13 +1,13 @@
 # Téléchargements TRAPS
 
-**[Jugement 0.135 — Windows 10/11 x64, Python inclus](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-135)**  
+**[Jugement 0.138 — Windows 10/11 x64, Python inclus](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-138)**  
 **[TRAPS 2.0 — APK159 Android](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-159)**
 
 Téléchargements publics, sans compte GitHub. Les sources restent privées ; les logiciels restent soumis à leur licence propriétaire.
 
 ## Installer Jugement
 
-Pour une première installation, téléchargez **Jugement_TRAPS_0.135_Windows_x64.zip**, faites **Extraire tout**, puis lancez **Installer_Jugement.bat** à la racine du dossier extrait. Choisissez **Serveur Jugement** ou **Juge Arbitre** et acceptez l’autorisation Windows. Python est fourni ; programme et Python sont installés dans **Programmes / Jugement_TRAPS**. Le raccourci **Jugement** du Bureau permet ensuite de lancer l’application dans une fenêtre de navigateur dédiée.
+Pour une première installation, téléchargez **Jugement_TRAPS_0.138_Windows_x64.zip**, faites **Extraire tout**, puis lancez **Installer_Jugement.bat** à la racine du dossier extrait. Choisissez **Serveur Jugement** ou **Juge Arbitre** et acceptez l’autorisation Windows. Python est fourni ; programme et Python sont installés dans **Programmes / Jugement_TRAPS**. Le raccourci **Jugement** du Bureau permet ensuite de lancer l’application dans une fenêtre de navigateur dédiée.
 
 Les données de course restent dans le profil Windows, séparées du programme. Une mise à jour conserve les données et l’association JA. **Ne désinstallez pas Jugement et ne supprimez pas ses données.** Les ZIP de petits correctifs sont destinés à l’assistant de mise à jour ; ils ne constituent pas une première installation. Les liens « Source code » de GitHub ne sont pas les installateurs.
 
@@ -16,21 +16,21 @@ Les données de course restent dans le profil Windows, séparées du programme. 
 - **Depuis 0.128 et les versions plus récentes :** utilisez **Mise à jour → Jugement → Installer et redémarrer**. Le téléchargement est vérifié avant l’arrêt ; l’assistant utilise un correctif partiel seulement si la base correspond exactement, sinon le paquet complet. Les contrôles d’identité, la relance et le retour arrière sont conservés.
 - **Depuis 0.127, 0.126 et les versions antérieures :** faites une fois l’installation manuelle guidée directement avec la dernière version, sans étape intermédiaire. Téléchargez le ZIP complet, faites **Extraire tout**, quittez l’ancienne instance par **Arrêter Jugement et quitter**, puis lancez **Installer_Jugement.bat** et conservez le rôle habituel. Reprenez par le raccourci **Jugement** du Bureau.
 
-Une version privée déjà numérotée **0.135** doit utiliser l’installateur complet pour passer à la distribution officielle : l’assistant ne propose pas une mise à jour vers le même numéro.
+La référence **0.135 R4** est maintenant distribuée sous le numéro **0.138**, pour être détectée aussi par les anciennes 0.135 de test, notamment R1. Depuis ces versions, utilisez **Vérifier maintenant**, puis **Installer et redémarrer**. Le correctif partiel est proposé uniquement pour une base exacte ; sinon le complet est utilisé automatiquement.
 
-Le premier passage depuis un ancien lanceur peut encore demander une confirmation de fermeture ; validez-la normalement. Le lanceur 0.135 ferme sa fenêtre automatiquement pendant les mises à jour suivantes autorisées et conserve la confirmation pour une fermeture manuelle. Effectuez les mises à jour hors course ; une autorisation Windows peut rester nécessaire. Les contrôles et les limites des validations figurent dans chaque release.
+Le premier passage depuis un ancien lanceur peut encore demander une confirmation de fermeture ; validez-la normalement. Le lanceur 0.138 ferme sa fenêtre automatiquement pendant les mises à jour suivantes autorisées et conserve la confirmation pour une fermeture manuelle. Effectuez les mises à jour hors course ; une autorisation Windows peut rester nécessaire. Les contrôles et les limites des validations figurent dans chaque release.
 
 ## TRAPS et distribution locale
 
-Dans Jugement, **Mise à jour → TRAPS 2.0 · téléphones → Télécharger et distribuer** télécharge et vérifie l’APK officielle puis permet sa distribution locale aux téléphones sans Internet. Le paquet Jugement **0.135 R4**, référence issue des essais, fournit également l’APK159 et le diagnostic. Les journaux sont compressés sans perte sous **Documents / Jugement**. Les maquettes modernes ne sont pas intégrées. Installez l’APK comme une mise à jour, sans désinstaller TRAPS ; la signature Android historique est conservée.
+Dans Jugement, **Mise à jour → TRAPS 2.0 · téléphones → Télécharger et distribuer** télécharge et vérifie l’APK officielle puis permet sa distribution locale aux téléphones sans Internet. Le paquet Jugement **0.138 (base 0.135 R4)**, référence issue des essais, fournit également l’APK159 et le diagnostic. Les journaux sont compressés sans perte sous **Documents / Jugement**. Les maquettes modernes ne sont pas intégrées. Installez l’APK comme une mise à jour, sans désinstaller TRAPS ; la signature Android historique est conservée.
 
-Dans **CompetFFCK · Liaison**, la 0.135 propose le maximum des avis reçus (par défaut) ou les pénalités des transmetteurs uniquement. La réception conserve ses priorités publiques. Avec l’APK159, les données datées avant libération peuvent encore arriver depuis l’ancien téléphone, sans réactiver son poste ni écraser les données plus récentes du remplaçant. Les contenus dont la date ne peut pas être prouvée restent conservés pour vérification. Les sauvegardes, protections et ACK réels sont conservés. Le détail et les limites des essais figurent dans les notes de release.
+Dans **CompetFFCK · Liaison**, la 0.138 propose le maximum des avis reçus (par défaut) ou les pénalités des transmetteurs uniquement. La réception conserve ses priorités publiques. Avec l’APK159, les données datées avant libération peuvent encore arriver depuis l’ancien téléphone, sans réactiver son poste ni écraser les données plus récentes du remplaçant. Les contenus dont la date ne peut pas être prouvée restent conservés pour vérification. Les sauvegardes, protections et ACK réels sont conservés. Le détail et les limites des essais figurent dans les notes de release.
 
 ## Guides illustrés
 
 - [Guide TRAPS 2.0 pour Android — 14 pages](guides/Guide_TRAPS_2.0.pdf)
 - [Guide Jugement TRAPS — Serveur et Juge Arbitre — 17 pages](guides/Guide_Jugement_TRAPS.pdf)
 
-Référence : **APK159 / Jugement 0.135 R4**, révision du **10 décembre 2026**. Les mêmes liens sont conservés lors des mises à jour des guides ; les captures historiques sont identifiées. Les exemples utilisent des données fictives.
+Référence : **APK159 / Jugement 0.138 (base R4)**, révision du **10 décembre 2026**. Les mêmes liens sont conservés lors des mises à jour des guides ; les captures historiques sont identifiées. Les exemples utilisent des données fictives.
 
 Les versions sont recherchées au démarrage ou sur demande, sans recherche périodique pendant la course. Les 10 dernières versions publiées de chaque application sont conservées dans [Releases](https://github.com/sdebliquy35-source/TRAPS-distribution/releases). Les fichiers et les journaux de course privés ne sont jamais publiés dans ce dépôt.
