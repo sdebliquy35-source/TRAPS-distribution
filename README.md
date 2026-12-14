@@ -1,6 +1,7 @@
 # Téléchargements TRAPS
 
-**[Jugement 0.141 — Windows 10/11 x64, Python inclus](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-141)**  
+**[Jugement 0.141 — Windows 10/11 x64, Python inclus](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-141)**
+
 **[TRAPS 2.0 — APK160 Android](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-160)**
 
 Téléchargements publics, sans compte GitHub. Les sources restent privées ; les logiciels restent soumis à leur licence propriétaire.
