@@ -3,14 +3,22 @@
   "applications": {
     "traps": {
       "latest": {
-        "build": 159,
-        "version": "2.0.0-159",
-        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-159/TRAPS_2.0_APK159.apk",
-        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-159",
-        "sha256": "59a72ab83980b6c8b0bc8172bdfcd0be0e5bf26f44bb92a69f6119a31b720720",
+        "build": 160,
+        "version": "2.0.0-160",
+        "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-160/TRAPS_2.0_APK160.apk",
+        "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-160",
+        "sha256": "527e223aca99ac09b6aeb77e54dc0fb5c11f1062bb7b8d08089934cfd4d42ee3",
         "bytes": 3026438
       },
       "releases": [
+        {
+          "build": 160,
+          "version": "2.0.0-160",
+          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-160/TRAPS_2.0_APK160.apk",
+          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-160",
+          "sha256": "527e223aca99ac09b6aeb77e54dc0fb5c11f1062bb7b8d08089934cfd4d42ee3",
+          "bytes": 3026438
+        },
         {
           "build": 159,
           "version": "2.0.0-159",
@@ -81,14 +89,6 @@
           "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-127/TRAPS_2.0_APK127.apk",
           "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-127",
           "sha256": "2bec7933a85e98857ba12eecb9afb22b59e2903a3d5b63b0b85a6c60b3266ad1",
-          "bytes": 2973190
-        },
-        {
-          "build": 126,
-          "version": "2.0.0-126",
-          "url": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/download/traps-126/TRAPS_2.0_APK126.apk",
-          "page": "https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-126",
-          "sha256": "c5a9f5f4a57e59dd9938b8c8191f86072b5136581cf6eb907aac36d9d90bf61c",
           "bytes": 2973190
         }
       ]
