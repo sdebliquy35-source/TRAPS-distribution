@@ -11,6 +11,22 @@ def request(path,method='GET',data=None,accept=None):
         raw=r.read()
         if r.status==204:return None
         return raw if accept=='application/octet-stream' else json.loads(raw)
+def stale_releases(releases,catalog):
+    """Only superseded published TRAPS/Jugement versions, after both new catalogs exist."""
+    applications=catalog.get('applications',{})
+    if (applications.get('jugement',{}).get('latest')or {}).get('build',0)<159 or (applications.get('traps',{}).get('latest')or {}).get('build',0)<197:return []
+    selected=[]
+    for app in ('jugement','traps'):
+        kept=applications.get(app,{}).get('releases',[])
+        if len(kept)!=10:continue
+        floor=min(x['build']for x in kept);tags={app+'-'+str(x['build'])for x in kept}
+        for release in releases:
+            tag=release.get('tag_name','');match=re.fullmatch(app+r'-([1-9][0-9]*)',tag)
+            if not match or release.get('draft')or tag in tags or int(match[1])>=floor:continue
+            if type(release.get('id'))is not int:raise ValueError('Release sans identifiant certain')
+            selected.append((release['id'],tag))
+    return selected
+
 # Read the current catalogue from the branch, not from the triggering tag.
 current=request('/contents/catalog.json')
 current_bytes=base64.b64decode(current['content'])
@@ -141,7 +157,11 @@ for entry in repair:
     if entry['build']>=128:entry['url']=entry['page']
 legacy['applications']['jugement']={'latest':repair[0] if repair else None,'releases':repair}
 publish_catalog('catalog.json',legacy,current,'Oriente les anciens assistants vers la migration guidee')
-# Keep ten catalogue entries without deleting existing public installers.
-# In particular, publishing the repair must not remove the last legacy EXE
-# or another download that an operator may still need for recovery.
-print('Catalogues publies : migration manuelle des anciens assistants, mises a jour automatiques des clients corriges ; dix entrees par application, anciens telechargements conserves.')
+# Both verified catalogues are public before removing superseded installers.
+# Retain all source tags and all drafts; Wi-Fi and newer test versions stay intact.
+for release_id,tag in stale_releases(releases,catalog):
+    current=request('/releases/'+str(release_id))
+    if current.get('tag_name')!=tag or current.get('draft'):raise ValueError('La release a change depuis le bilan')
+    request('/releases/'+str(release_id),'DELETE')
+    print('Ancienne release retiree : '+tag)
+print('Catalogues et dix versions stables par application actualises ; sources et donnees privees conservees.')

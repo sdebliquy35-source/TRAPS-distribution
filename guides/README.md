@@ -1,8 +1,8 @@
-# Guides d’utilisation
+# Guides pratiques
 
-- [TRAPS 2.0 pour Android](Guide_TRAPS_2.0.pdf)
-- [Jugement TRAPS — Serveur et Poste Juge Arbitre](Guide_Jugement_TRAPS.pdf)
+Deux pages par application, révision du21décembre2026 (Jugement0.159/APK197). Captures fictives et fonctions essentielles.
 
-Révision du 14 décembre 2026 : APK160 et Jugement 0.141. Les guides présentent la saisie des justifications, les corrections, le choix des boutons de pénalités, la liste des dossards et la mise à jour Windows en Serveur ou Juge Arbitre. Le relais expérimental DNS/DNF vers Chrono est désactivé et masqué dans cette version.
+- [Guide TRAPS2.0](Guide_TRAPS_2.0.pdf)
+- [Guide Jugement](Guide_Jugement_TRAPS.pdf)
 
-Les captures utilisent des données fictives et des applications de capture isolées. Les captures antérieures sont identifiées lorsque leur écran reste inchangé. Les PDF sont remplacés aux mêmes emplacements et leurs liens restent identiques. Les sources éditables des guides et des applications restent privées.
+Les liens sont conservés ; les sources éditables et les anciennes pages restent privées.
