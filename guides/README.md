@@ -1,8 +1,6 @@
-# Guides pratiques
+# Modes d’emploi complets
 
-Deux pages par application, révision du21décembre2026 (Jugement0.159/APK197). Captures fictives et fonctions essentielles.
+- [TRAPS 2.0 pour Android — 14 pages](Guide_TRAPS_2.0.pdf)
+- [Jugement — Serveur et Juge Arbitre — 17 pages](Guide_Jugement_TRAPS.pdf)
 
-- [Guide TRAPS2.0](Guide_TRAPS_2.0.pdf)
-- [Guide Jugement](Guide_Jugement_TRAPS.pdf)
-
-Les liens sont conservés ; les sources éditables et les anciennes pages restent privées.
+Les éditions complètes du 14 décembre 2026 sont rétablies à l’identique, aux mêmes liens. Référence des guides : APK160 / Jugement 0.141. Les fonctionnalités plus récentes sont détaillées dans les notes des releases. Les sources éditables restent privées.

@@ -9,12 +9,12 @@ Pour mettre à jour, quitter normalement Jugement et conserver son rôle. Depuis
 
 Installer l’APK197 par-dessus TRAPS 2.0, sans désinstaller. Le Serveur peut fournir l’APK sur le réseau local : les téléphones utilisent **Mises à jour → Jugement local**, sans Internet. La signature Android est conservée.
 
-## Deux guides pratiques, deux pages chacun
+## Guides illustrés complets
 
-- [Guide TRAPS 2.0 : saisie, JA et Gestionnaire](guides/Guide_TRAPS_2.0.pdf)
-- [Guide Jugement : préparation, suivi et incidents](guides/Guide_Jugement_TRAPS.pdf)
+- [Guide TRAPS 2.0 pour Android — 14 pages](guides/Guide_TRAPS_2.0.pdf)
+- [Guide Jugement — Serveur et Juge Arbitre — 17 pages](guides/Guide_Jugement_TRAPS.pdf)
 
-Les liens restent identiques. Révision du 21 décembre 2026, Jugement 0.159/APK197. Les captures utilisent des données fictives ; les sources éditables et les anciennes pages restent privées.
+Les modes d’emploi complets ont été rétablis à l’identique, aux mêmes liens. Ces éditions sont celles du 14 décembre 2026 (APK160 / Jugement 0.141). Les évolutions récentes restent détaillées dans les notes des releases. Les sources éditables et les données de course restent privées.
 
 ## Cette version
 
