@@ -1,6 +1,6 @@
 # Télécharger Jugement et TRAPS 2.0
 
-**[Jugement 0.159 — paquet complet Windows](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-159)**  
+**[Jugement 0.159 — paquet complet Windows](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/jugement-159)**
 **[TRAPS 2.0 — APK197 Android](https://github.com/sdebliquy35-source/TRAPS-distribution/releases/tag/traps-197)**
 
 Pour une nouvelle installation, un seul fichier : **Jugement_TRAPS_0.159_Windows_x64.zip**. Il contient Jugement Serveur et JA, Python, le diagnostic et l’APK197. Faire **Extraire tout**, puis lancer **Installer_Jugement.bat** à la racine. Choisir le rôle et utiliser ensuite le raccourci Bureau. Les liens « Source code » de GitHub ne sont pas les installateurs.
@@ -11,10 +11,12 @@ Installer l’APK197 par-dessus TRAPS 2.0, sans désinstaller. Le Serveur peut f
 
 ## Guides illustrés complets
 
-- [Guide TRAPS 2.0 pour Android — 14 pages](guides/Guide_TRAPS_2.0.pdf)
-- [Guide Jugement — Serveur et Juge Arbitre — 17 pages](guides/Guide_Jugement_TRAPS.pdf)
+| Guide | Français | English |
+| --- | --- | --- |
+| TRAPS 2.0 APK197 - 21 pages | [Télécharger](guides/Guide_TRAPS_2.0.pdf) | [Download](guides/Guide_TRAPS_2.0_EN.pdf) |
+| Jugement 0.159 - 20 pages | [Télécharger](guides/Guide_Jugement_TRAPS.pdf) | [Download](guides/Guide_Jugement_TRAPS_EN.pdf) |
 
-Les modes d’emploi complets ont été rétablis à l’identique, aux mêmes liens. Ces éditions sont celles du 14 décembre 2026 (APK160 / Jugement 0.141). Les évolutions récentes restent détaillées dans les notes des releases. Les sources éditables et les données de course restent privées.
+Éditions complètes du 22 décembre 2026, illustrées avec les versions actuelles et des données fictives. Les guides expliquent les fonctions, les délais d’envoi, les priorités et les confirmations. Les liens français restent identiques. Les sources éditables et les données de course restent privées.
 
 ## Cette version
 
